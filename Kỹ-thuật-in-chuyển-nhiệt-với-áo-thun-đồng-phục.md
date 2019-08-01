@@ -20,4 +20,4 @@ Kỹ thuật in chuyển nhiệt có các ưu điểm như:
 
 Chính những ưu điểm vượt trội của mình, in chuyển nhiệt được sử dụng phổ biến trong các lĩnh vực như: thời trang, đồ mỹ nghệ, thiết kế nội thất... Đặc biệt trong đó là dịch vụ in ấn quà tặng, dịch vụ may [**áo thun**](https://www.bici.vn) theo yêu cầu.
 
-**In chuyển nhiệt **giúp cho những logo, họa tiết in có độ phức tạp cao, nhiều màu sắc rất rõ nét, hình in trung thực, in được nhiều hình mà các kỹ thuật in cơ bản của in lụa rất khó in được. Đặc biệt, in chuyển nhiệt được phát huy tối ưu khi in trên các loại áo thun màu sáng.
+In chuyển nhiệt giúp cho những logo, họa tiết in có độ phức tạp cao, nhiều màu sắc rất rõ nét, hình in trung thực, in được nhiều hình mà các kỹ thuật in cơ bản của in lụa rất khó in được. Đặc biệt, in chuyển nhiệt được phát huy tối ưu khi in trên các loại áo thun màu sáng.
