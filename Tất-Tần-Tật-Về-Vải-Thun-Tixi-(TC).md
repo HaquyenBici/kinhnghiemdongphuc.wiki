@@ -1,4 +1,4 @@
- Vải thun Tixi hay còn gọi là vải thun TC hoặc cotton 35/65 được sử dụng khá phổ biến hiện nay. Tuy nhiên không phải ai cũng có nhiều kiến thức về chất vải này. Cùng chúng tôi cập nhật ngay tất tần tật về vải TC bạn nhé!
+[Vải thun tixi](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/T%E1%BA%A5t-T%E1%BA%A7n-T%E1%BA%ADt-V%E1%BB%81-V%E1%BA%A3i-Thun-Tixi-(TC)) hay còn gọi là vải thun TC hoặc cotton 35/65 được sử dụng khá phổ biến hiện nay. Tuy nhiên không phải ai cũng có nhiều kiến thức về chất vải này. Cùng chúng tôi cập nhật ngay tất tần tật về vải TC bạn nhé!
 
 ## Vải Thun Tixi Là Gì?
 ✔ Một câu hỏi được khá nhiều người thắc mắc và mong muốn tìm lời giải đáp: Vải thun tixi là gì?
