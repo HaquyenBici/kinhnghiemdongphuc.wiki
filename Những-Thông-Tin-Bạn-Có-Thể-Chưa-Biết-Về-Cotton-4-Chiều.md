@@ -1,4 +1,4 @@
-Cotton 4 chiều là chất liệu vải được sử dụng khá phổ biến trong may mặc ngày nay, đặc biệt là trong may quần áo. Vậy cotton 4 chiều là gì? Những đặc tính của vải này như thế nào? Đọc ngay bài viết này để trả lời những thắc mắc của mình bạn nhé!
+[Cotton 4 chiều](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/Nh%E1%BB%AFng-Th%C3%B4ng-Tin-B%E1%BA%A1n-C%C3%B3-Th%E1%BB%83-Ch%C6%B0a-Bi%E1%BA%BFt-V%E1%BB%81-Cotton-4-Chi%E1%BB%81u) là chất liệu vải được sử dụng khá phổ biến trong may mặc ngày nay, đặc biệt là trong may quần áo. Vậy cotton 4 chiều là gì? Những đặc tính của vải này như thế nào? Đọc ngay bài viết này để trả lời những thắc mắc của mình bạn nhé!
 
 ## Cotton 4 Chiều Là Gì?
 ✔ Trong may mặc nói chung là ngành công nghiệp thời trang nói riêng có rất nhiều các loại vải được sử dụng và trở nên rất quen thuộc với mọi người như: vải cotton (100%, 65/35, 35/65..), vải kaki, vải cá sấu... Nhưng nếu đánh giá chất liệu được yêu thích và phổ biến nhất có lẽ cotton 4 chiều xứng danh hạng nhất.
