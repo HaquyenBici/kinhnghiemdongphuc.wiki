@@ -1,4 +1,4 @@
-Công đoạn in áo thun là một trong những công đoạn giúp làm nên tính thẩm mỹ cũng như dấu ấn, vẻ đẹp riêng cho chiếc áo thun đồng phục của bạn. Nội dung hôm nay sẽ cập nhật về các loại mực in áo thun thông dụng nhất. Cùng tìm hiểu bạn nhé!
+Công đoạn in áo thun là một trong những công đoạn giúp làm nên tính thẩm mỹ cũng như dấu ấn, vẻ đẹp riêng cho chiếc áo thun đồng phục của bạn. Nội dung hôm nay sẽ [cập nhật về các loại mực in áo thun thông dụng nhất](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/C%E1%BA%ADp-Nh%E1%BA%ADt-V%E1%BB%81-C%C3%A1c-Lo%E1%BA%A1i-M%E1%BB%B1c-In-%C3%81o-Thun-Th%C3%B4ng-D%E1%BB%A5ng-Nh%E1%BA%A5t). Cùng tìm hiểu bạn nhé!
 
 ## Các Loại Mực In Áo Thun Đồng Phục Phổ Biến Hiện Nay
 ✔ Trong in ấn may mặc hiện nay có 5 loại mực in áo thun thông dụng nhất như:
