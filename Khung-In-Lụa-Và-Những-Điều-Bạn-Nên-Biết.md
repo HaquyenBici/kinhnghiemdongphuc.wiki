@@ -1,4 +1,4 @@
-Khung in lụa là vật dụng không thể vắng mặt khi thực hiện kỹ thuật in lụa. Cùng mình đọc ngay những thông tin trong bài viết hữu để có kiến thức hữu ích về nó bạn nhé!
+[Khung in lụa](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/Khung-In-L%E1%BB%A5a-V%C3%A0-Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) là vật dụng không thể vắng mặt khi thực hiện kỹ thuật in lụa. Cùng mình đọc ngay những thông tin trong bài viết hữu để có kiến thức hữu ích về nó bạn nhé!
 
 ## Khung In Lụa Là Gì?
 ✔ Khung in lụa được dùng để căn lụa làm chế bản lụa và in lụa, là công cụ vô cùng cần thiết trong in lụa. Hình ảnh của khung lụa gần giống như khung tranh hình chữ nhật và có những đặc điểm sau:
