@@ -1,4 +1,4 @@
-Áo polo nổi tiếng là item được các tín đồ thời trang yêu thích. Vậy áo polo là gì? Cùng mình tìm hiểu chi tiết về kiểu áo này bạn nhé!
+[Áo polo](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/%C3%81o-Polo-V%C3%A0-Nh%E1%BB%AFng-Th%C3%B4ng-Tin-C%C3%B3-Th%E1%BB%83-B%E1%BA%A1n-Ch%C6%B0a-Bi%E1%BA%BFt) nổi tiếng là item được các tín đồ thời trang yêu thích. Vậy áo polo là gì? Cùng mình tìm hiểu chi tiết về kiểu áo này bạn nhé!
 
 ## Áo Polo Là Gì
 Áo polo là loại áo có cổ hay cụ thể hơn là kiểu áo cổ gập với một tên gọi khác là áo phông polo. Áo thun polo được may bằng chất liệu vải thun co giãn, sở hữu khả năng thấm hút mồ hôi tốt, đem đến cho người mặc sự thoải mái, dễ chịu và thông thoáng.
