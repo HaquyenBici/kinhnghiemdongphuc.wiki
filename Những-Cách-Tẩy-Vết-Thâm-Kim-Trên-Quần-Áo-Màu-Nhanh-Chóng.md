@@ -1,4 +1,4 @@
-Để loại bỏ những vết thâm kim xấu xí xuất hiện trên quần áo của bạn, hãy tham khảo ngay những cách tẩy vết thâm kim trên quần áo màu nhanh chóng được tổng hợp dưới đây nhé!
+Để loại bỏ những vết thâm kim xấu xí xuất hiện trên quần áo của bạn, hãy tham khảo ngay [những cách tẩy vết thâm kim trên quần áo màu nhanh chóng](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/Nh%E1%BB%AFng-C%C3%A1ch-T%E1%BA%A9y-V%E1%BA%BFt-Th%C3%A2m-Kim-Tr%C3%AAn-Qu%E1%BA%A7n-%C3%81o-M%C3%A0u-Nhanh-Ch%C3%B3ng) được tổng hợp dưới đây nhé!
 
 ## Nguyên Nhân Xuất Hiện Vết Thâm Kim Trên Quần Áo Màu
 Thâm kim chính là hiện tượng trên bề mặt quần áo xuất hiện những chấm đen lốm đốm. thường gặp nhất là ở những vị trí như cổ, nách, lưng áo. Trường hợp nếu không xử lý kịp thời vết thâm kim ngày càng nghiêm trọng hơn, khiến cho chiếc áo mất đi tính thẩm mỹ vốn có của chúng.
