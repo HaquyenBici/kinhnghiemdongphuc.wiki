@@ -1,4 +1,4 @@
-Quy định về trang phục công sở là rất cần thiết đối với nhiều doanh nghiệp. CÙng đọc ngay những nội dung dưới đây để có thông tin hữu ích cho mình bạn nhé!
+[Quy định về trang phục công sở](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/C%E1%BA%ADp-Nh%E1%BA%ADt-Chi-Ti%E1%BA%BFt-Quy-%C4%90%E1%BB%8Bnh-V%E1%BB%81-Trang-Ph%E1%BB%A5c-C%C3%B4ng-S%E1%BB%9F-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) là rất cần thiết đối với nhiều doanh nghiệp. CÙng đọc ngay những nội dung dưới đây để có thông tin hữu ích cho mình bạn nhé!
 
 ## Quy Định Về Trang Phục Công Sở Của Các Doanh Nghiệp Hiện Nay
 Nói đến Quy định về trang phục công sở, mỗi công ty doanh nghiệp sẽ áp dụng những quy định riêng biệt, dưới đây là một số quy định mà bạn có thể biết:
