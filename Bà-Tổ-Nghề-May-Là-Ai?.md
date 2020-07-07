@@ -1,4 +1,4 @@
-Giỗ tổ nghề may, tưởng nhớ công ơn bà tổ nghề đã có công tạo nên nghề. Vậy Bà Tổ nghề may là ai? Cùng tìm hiểu ngay bạn nhé!
+Giỗ tổ nghề may, tưởng nhớ công ơn bà tổ nghề đã có công tạo nên nghề. Vậy [Bà Tổ nghề may là ai?](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/B%C3%A0-T%E1%BB%95-Ngh%E1%BB%81-May-L%C3%A0-Ai%3F) Cùng tìm hiểu ngay bạn nhé!
 
 ## Ngày Giỗ Tổ Nghề May
 Vào ngày 12 tháng 12 hằng năm, những người thợ may hay người kinh doanh trong lĩnh vực may mặc thường thành kính sắm lễ Giỗ tổ nghề may để cung kính tưởng nhớ các vị tiền bối có công lưu truyền thủ nghệ.
