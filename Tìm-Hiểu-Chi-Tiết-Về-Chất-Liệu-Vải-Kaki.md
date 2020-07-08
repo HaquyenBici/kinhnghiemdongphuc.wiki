@@ -1,4 +1,4 @@
-Chúng ta đã quá quen thuộc với những sản phẩm được làm từ chất liệu vải kaki như quần áo, khăn trải bàn... Vậy bạn có biết vải kaki có nguồn gốc từ đâu và cách để sử dụng chúng luôn được bền lâu không? Cùng tìm hiểu ngay tại bài viết này nhé!
+Chúng ta đã quá quen thuộc với những sản phẩm được làm từ [chất liệu vải kaki](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/T%C3%ACm-Hi%E1%BB%83u-Chi-Ti%E1%BA%BFt-V%E1%BB%81-Ch%E1%BA%A5t-Li%E1%BB%87u-V%E1%BA%A3i-Kaki) như quần áo, khăn trải bàn... Vậy bạn có biết vải kaki có nguồn gốc từ đâu và cách để sử dụng chúng luôn được bền lâu không? Cùng tìm hiểu ngay tại bài viết này nhé!
 
 ## Vải Kaki Là Gì?
 Vải kaki là chất liệu vải được dệt từ 100% cotton hoặc sợi pha cotton kết hợp sợi tổng hợp. Vải kaki có mình vải khá dài và cứng cáp. Với thành phần cotton trong sợi vải được dệt chắc chắn mang đến cảm giác mát mẻ, thoáng mát và tiện dụng cho người mặc.
