@@ -1,4 +1,4 @@
-Bạn muốn tìm hiểu chi tiết về các chất liệu vải may áo bóng đá để chuẩn bị đặt may cho mình một bộ. Vậy còn chần chừ gì nữa mà không bỏ túi ngay những thông tin hữu ích ở đây chứ!
+Bạn muốn tìm hiểu chi tiết về [các chất liệu vải may áo bóng đá](https://github.com/HaquyenBici/kinhnghiemdongphuc/wiki/M%C3%A1ch-B%E1%BA%A1n-Th%C3%B4ng-Tin-Chi-Ti%E1%BA%BFt-V%E1%BB%81-C%C3%A1c-Ch%E1%BA%A5t-Li%E1%BB%87u-V%E1%BA%A3i-May-%C3%81o-B%C3%B3ng-%C4%90%C3%A1) để chuẩn bị đặt may cho mình một bộ. Vậy còn chần chừ gì nữa mà không bỏ túi ngay những thông tin hữu ích ở đây chứ!
 
 ## Tạo Sao Cần Biết Về Chất Liệu Vải Áo Bóng Đá?
 Muốn mua được những bộ quần áo bóng đá đẹp, rẻ và đúng với nhu cầu của mình, bạn cần phải biết về những chất liệu vải thường được dùng để may áo bóng đá.
